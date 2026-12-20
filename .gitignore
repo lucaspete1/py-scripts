@@ -1,0 +1,10 @@
+# py-scripts (lucaspete1) local ignores
+__pycache__/
+.venv/
+*.pyc
+*.bak
+*.swp
+*.log
+.DS_Store
+coverage/
+.pytest_cache/
